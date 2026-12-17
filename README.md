@@ -2,6 +2,13 @@
 
 I'm a final-year Computer Science student at **Universidad Complutense de Madrid (UCM)**, interested in software engineering, cybersecurity and systems.
 
+### Personal project
+
+**[Atrezo](https://github.com/sevillaa/Atrezo)**  
+`Python` `GTK 3` `GNOME Shell` `GitHub Actions`
+
+A desktop app for Ubuntu that applies complete GNOME styles (wallpaper, theme, icons, dock, fonts, terminal) and one-click work modes that place apps and windows, on X11 and Wayland. Every change can be undone. Shipped as a single zipapp with reproducible builds and checksummed releases.
+
 ### University team projects
 
 **[Bistro FDI](https://github.com/sevillaa/AW)**  
